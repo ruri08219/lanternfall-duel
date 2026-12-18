@@ -22,10 +22,10 @@ export const SUITS = [
 
 /** Card kinds: how a card behaves beyond its power. */
 export const KINDS = {
-  strike: { label: 'Strike', note: 'Win the clash to deal damage.' },
-  guard: { label: 'Guard', note: 'Lose softly: damage halved, +1 energy next clash.' },
-  mend: { label: 'Mend', note: 'Restore 3 Light after the clash.' },
-  surge: { label: 'Surge', note: 'Draw an extra card after the clash.' },
+  strike: { label: 'Strike', note: 'Win the clash to deal damage (1–5 by margin).' },
+  guard: { label: 'Guard', note: 'If you lose, damage is halved (rounded down) and you bank +1 energy.' },
+  mend: { label: 'Mend', note: 'Restore 3 Light after the clash, win or lose.' },
+  surge: { label: 'Surge', note: 'Draw an extra card after the clash — a wider hand, more reads.' },
 };
 
 /** Original card names per suit and kind, so every card reads like a small story. */
